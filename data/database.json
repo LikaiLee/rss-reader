@@ -1353,6 +1353,11 @@
         "url": "https://sspai.com/feed",
         "feeds": [
             {
+                "title": "ArcZip：更关心「下一步」的解压工具",
+                "link": "https://sspai.com/post/119133",
+                "published": "2026-11-29"
+            },
+            {
                 "title": "「黑五」值得买：不容错过的数码硬件优惠",
                 "link": "https://sspai.com/post/119651",
                 "published": "2026-11-28"
@@ -33418,7 +33423,7 @@
                 "published": "2021-10-20"
             }
         ],
-        "new_feeds": 2
+        "new_feeds": 1
     },
     {
         "id": 2,

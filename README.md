@@ -3,7 +3,7 @@
 ## 来源分类
 
 * [阮一峰的网络日志](#阮一峰的网络日志)
-* [少数派](#少数派) 【+2】
+* [少数派](#少数派) 【+1】
 * [V2EX](#V2EX) 【+50】
 * [知乎每日精选](#知乎每日精选)
 * [好工具周刊](#好工具周刊)
@@ -35,6 +35,7 @@
     </summary>
 
 
+* [【2026-11-29】 ArcZip：更关心「下一步」的解压工具](https://sspai.com/post/119133)
 * [【2026-11-28】 「黑五」值得买：不容错过的数码硬件优惠](https://sspai.com/post/119651)
 * [【2026-11-28】 本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限](https://sspai.com/post/119686)
 * [【2026-11-27】 本周看什么 | 最近值得一看的 8 部作品](https://sspai.com/post/119658)
@@ -44,7 +45,6 @@
 * [【2026-11-26】 论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图](https://sspai.com/post/119563)
 * [【2026-11-26】 我用AI做了一张两千年的中国历史地图](https://sspai.com/post/117510)
 * [【2026-11-26】 派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等](https://sspai.com/post/119560)
-* [【2026-11-25】 翻开 2027， 值得入手的新年日历推荐](https://sspai.com/post/119264)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-11-28 13:52:41
+:alarm_clock: 更新时间: 2026-11-29 13:57:03
