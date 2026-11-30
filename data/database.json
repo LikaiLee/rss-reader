@@ -1353,6 +1353,31 @@
         "url": "https://sspai.com/feed",
         "feeds": [
             {
+                "title": "派评 | 近期值得关注的 App",
+                "link": "https://sspai.com/post/119811",
+                "published": "2026-11-30"
+            },
+            {
+                "title": "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
+                "link": "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
+                "published": "2026-11-30"
+            },
+            {
+                "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+                "link": "https://sspai.com/post/119669",
+                "published": "2026-11-30"
+            },
+            {
+                "title": "思维导图：要自己「画」，不要「读」别人的",
+                "link": "https://sspai.com/post/119533",
+                "published": "2026-11-30"
+            },
+            {
+                "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+                "link": "https://sspai.com/post/119766",
+                "published": "2026-11-29"
+            },
+            {
                 "title": "ArcZip：更关心「下一步」的解压工具",
                 "link": "https://sspai.com/post/119133",
                 "published": "2026-11-29"
@@ -33423,7 +33448,7 @@
                 "published": "2021-10-20"
             }
         ],
-        "new_feeds": 1
+        "new_feeds": 5
     },
     {
         "id": 2,
