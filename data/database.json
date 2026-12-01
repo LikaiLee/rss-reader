@@ -1353,6 +1353,26 @@
         "url": "https://sspai.com/feed",
         "feeds": [
             {
+                "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
+                "link": "https://sspai.com/post/119862",
+                "published": "2026-12-01"
+            },
+            {
+                "title": "往返日本数次，这是我的东京购物地图",
+                "link": "https://sspai.com/post/119848",
+                "published": "2026-12-01"
+            },
+            {
+                "title": "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA",
+                "link": "https://sspai.com/post/119006",
+                "published": "2026-12-01"
+            },
+            {
+                "title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
+                "link": "https://sspai.com/post/119840",
+                "published": "2026-12-01"
+            },
+            {
                 "title": "派评 | 近期值得关注的 App",
                 "link": "https://sspai.com/post/119811",
                 "published": "2026-11-30"
@@ -33448,7 +33468,7 @@
                 "published": "2021-10-20"
             }
         ],
-        "new_feeds": 5
+        "new_feeds": 4
     },
     {
         "id": 2,
