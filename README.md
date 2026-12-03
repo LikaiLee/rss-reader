@@ -3,7 +3,7 @@
 ## 来源分类
 
 * [阮一峰的网络日志](#阮一峰的网络日志)
-* [少数派](#少数派) 【+4】
+* [少数派](#少数派) 【+5】
 * [V2EX](#V2EX) 【+50】
 * [知乎每日精选](#知乎每日精选)
 * [好工具周刊](#好工具周刊)
@@ -35,16 +35,16 @@
     </summary>
 
 
+* [【2026-12-02】 派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等](https://sspai.com/post/119930)
+* [【2026-12-02】 一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框](https://sspai.com/post/119918)
+* [【2026-12-02】 入门到精通：从今天开始成为感冒专家](https://sspai.com/post/84574)
+* [【2026-12-02】 久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验](https://sspai.com/post/119867)
+* [【2026-12-02】 派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等](https://sspai.com/post/119902)
 * [【2026-12-01】 社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧](https://sspai.com/post/119862)
 * [【2026-12-01】 往返日本数次，这是我的东京购物地图](https://sspai.com/post/119848)
 * [【2026-12-01】 怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA](https://sspai.com/post/119006)
 * [【2026-12-01】 派早报：英伟达扩大国家安全与出口管制合规措施等](https://sspai.com/post/119840)
 * [【2026-11-30】 派评 | 近期值得关注的 App](https://sspai.com/post/119811)
-* [【2026-11-30】 秋冬的甜与糯：南瓜和栗子的 13 道食谱](https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days)
-* [【2026-11-30】 从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？](https://sspai.com/post/119669)
-* [【2026-11-30】 思维导图：要自己「画」，不要「读」别人的](https://sspai.com/post/119533)
-* [【2026-11-29】 派早报：Anthropic 否认 Claude 故意破坏行为](https://sspai.com/post/119766)
-* [【2026-11-29】 ArcZip：更关心「下一步」的解压工具](https://sspai.com/post/119133)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-01 23:26:25
+:alarm_clock: 更新时间: 2026-12-03 04:34:48

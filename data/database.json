@@ -1353,6 +1353,31 @@
         "url": "https://sspai.com/feed",
         "feeds": [
             {
+                "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+                "link": "https://sspai.com/post/119930",
+                "published": "2026-12-02"
+            },
+            {
+                "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+                "link": "https://sspai.com/post/119918",
+                "published": "2026-12-02"
+            },
+            {
+                "title": "入门到精通：从今天开始成为感冒专家",
+                "link": "https://sspai.com/post/84574",
+                "published": "2026-12-02"
+            },
+            {
+                "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
+                "link": "https://sspai.com/post/119867",
+                "published": "2026-12-02"
+            },
+            {
+                "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
+                "link": "https://sspai.com/post/119902",
+                "published": "2026-12-02"
+            },
+            {
                 "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
                 "link": "https://sspai.com/post/119862",
                 "published": "2026-12-01"
@@ -33468,7 +33493,7 @@
                 "published": "2021-10-20"
             }
         ],
-        "new_feeds": 4
+        "new_feeds": 5
     },
     {
         "id": 2,
