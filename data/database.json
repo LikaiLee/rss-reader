@@ -5,6 +5,11 @@
         "url": "http://www.ruanyifeng.com/blog/atom.xml",
         "feeds": [
             {
+                "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+                "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+                "published": "2026-12-04"
+            },
+            {
                 "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
                 "link": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
                 "published": "2026-11-27"
@@ -1345,13 +1350,38 @@
                 "published": "2021-10-08"
             }
         ],
-        "new_feeds": 0
+        "new_feeds": 1
     },
     {
         "id": 1,
         "title": "少数派",
         "url": "https://sspai.com/feed",
         "feeds": [
+            {
+                "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+                "link": "https://sspai.com/post/119956",
+                "published": "2026-12-04"
+            },
+            {
+                "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+                "link": "https://sspai.com/post/119998",
+                "published": "2026-12-04"
+            },
+            {
+                "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+                "link": "https://sspai.com/post/119984",
+                "published": "2026-12-03"
+            },
+            {
+                "title": "新玩意 257｜少数派的编辑们最近买了啥？",
+                "link": "https://sspai.com/post/119988",
+                "published": "2026-12-03"
+            },
+            {
+                "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
+                "link": "https://sspai.com/post/119957",
+                "published": "2026-12-03"
+            },
             {
                 "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
                 "link": "https://sspai.com/post/119930",
