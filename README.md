@@ -2,8 +2,8 @@
 
 ## 来源分类
 
-* [阮一峰的网络日志](#阮一峰的网络日志) 【+1】
-* [少数派](#少数派) 【+5】
+* [阮一峰的网络日志](#阮一峰的网络日志)
+* [少数派](#少数派) 【+4】
 * [V2EX](#V2EX) 【+50】
 * [知乎每日精选](#知乎每日精选)
 * [好工具周刊](#好工具周刊)
@@ -35,16 +35,16 @@
     </summary>
 
 
+* [【2026-12-05】 具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证](https://sspai.com/prime/story/inside-release-notes-261205)
+* [【2026-12-05】 浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款](https://sspai.com/post/120053)
+* [【2026-12-04】 本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/120038)
+* [【2026-12-04】 怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本](https://sspai.com/post/119145)
 * [【2026-12-04】 为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器](https://sspai.com/post/119956)
 * [【2026-12-04】 派早报：微信适配液态玻璃和 iPhone Duo 等](https://sspai.com/post/119998)
 * [【2026-12-03】 又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊](https://sspai.com/post/119984)
 * [【2026-12-03】 新玩意 257｜少数派的编辑们最近买了啥？](https://sspai.com/post/119988)
 * [【2026-12-03】 Oura Ring 5 体验：一枚替代不了手表的戒指](https://sspai.com/post/119957)
 * [【2026-12-02】 派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等](https://sspai.com/post/119930)
-* [【2026-12-02】 一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框](https://sspai.com/post/119918)
-* [【2026-12-02】 入门到精通：从今天开始成为感冒专家](https://sspai.com/post/84574)
-* [【2026-12-02】 久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验](https://sspai.com/post/119867)
-* [【2026-12-02】 派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等](https://sspai.com/post/119902)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-04 05:42:59
+:alarm_clock: 更新时间: 2026-12-05 13:59:26
