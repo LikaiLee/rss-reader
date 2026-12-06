@@ -1358,6 +1358,11 @@
         "url": "https://sspai.com/feed",
         "feeds": [
             {
+                "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+                "link": "https://sspai.com/post/119330",
+                "published": "2026-12-06"
+            },
+            {
                 "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
                 "link": "https://sspai.com/prime/story/inside-release-notes-261205",
                 "published": "2026-12-05"
@@ -33543,7 +33548,7 @@
                 "published": "2021-10-20"
             }
         ],
-        "new_feeds": 4
+        "new_feeds": 1
     },
     {
         "id": 2,

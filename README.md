@@ -3,7 +3,7 @@
 ## 来源分类
 
 * [阮一峰的网络日志](#阮一峰的网络日志)
-* [少数派](#少数派) 【+4】
+* [少数派](#少数派) 【+1】
 * [V2EX](#V2EX) 【+50】
 * [知乎每日精选](#知乎每日精选)
 * [好工具周刊](#好工具周刊)
@@ -35,6 +35,7 @@
     </summary>
 
 
+* [【2026-12-06】 OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求](https://sspai.com/post/119330)
 * [【2026-12-05】 具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证](https://sspai.com/prime/story/inside-release-notes-261205)
 * [【2026-12-05】 浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款](https://sspai.com/post/120053)
 * [【2026-12-04】 本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/120038)
@@ -44,7 +45,6 @@
 * [【2026-12-03】 又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊](https://sspai.com/post/119984)
 * [【2026-12-03】 新玩意 257｜少数派的编辑们最近买了啥？](https://sspai.com/post/119988)
 * [【2026-12-03】 Oura Ring 5 体验：一枚替代不了手表的戒指](https://sspai.com/post/119957)
-* [【2026-12-02】 派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等](https://sspai.com/post/119930)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-05 13:59:26
+:alarm_clock: 更新时间: 2026-12-06 14:10:05
