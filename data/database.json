@@ -1358,6 +1358,26 @@
         "url": "https://sspai.com/feed",
         "feeds": [
             {
+                "title": "派评 | 近期值得关注的 App",
+                "link": "https://sspai.com/post/120157",
+                "published": "2026-12-07"
+            },
+            {
+                "title": "工作多年后，还有必要再读一个硕士吗？",
+                "link": "https://sspai.com/post/120120",
+                "published": "2026-12-07"
+            },
+            {
+                "title": "LaunchOS：原生的启动台，给念旧的你",
+                "link": "https://sspai.com/post/103701",
+                "published": "2026-12-07"
+            },
+            {
+                "title": "派早报：特斯拉 FSD 在中国落地",
+                "link": "https://sspai.com/post/120108",
+                "published": "2026-12-06"
+            },
+            {
                 "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
                 "link": "https://sspai.com/post/119330",
                 "published": "2026-12-06"
@@ -33548,7 +33568,7 @@
                 "published": "2021-10-20"
             }
         ],
-        "new_feeds": 1
+        "new_feeds": 4
     },
     {
         "id": 2,
