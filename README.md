@@ -35,16 +35,16 @@
     </summary>
 
 
+* [【2026-12-08】 社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票](https://sspai.com/post/120201)
+* [【2026-12-08】 我的 2026 年度好物](https://sspai.com/post/120162)
+* [【2026-12-08】 论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南](https://sspai.com/post/120065)
+* [【2026-12-08】 派早报：英国政府将于明年五月启动社交平台未成年人禁令等](https://sspai.com/post/120177)
 * [【2026-12-07】 派评 | 近期值得关注的 App](https://sspai.com/post/120157)
 * [【2026-12-07】 工作多年后，还有必要再读一个硕士吗？](https://sspai.com/post/120120)
 * [【2026-12-07】 LaunchOS：原生的启动台，给念旧的你](https://sspai.com/post/103701)
 * [【2026-12-06】 派早报：特斯拉 FSD 在中国落地](https://sspai.com/post/120108)
 * [【2026-12-06】 OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求](https://sspai.com/post/119330)
 * [【2026-12-05】 具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证](https://sspai.com/prime/story/inside-release-notes-261205)
-* [【2026-12-05】 浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款](https://sspai.com/post/120053)
-* [【2026-12-04】 本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/120038)
-* [【2026-12-04】 怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本](https://sspai.com/post/119145)
-* [【2026-12-04】 为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器](https://sspai.com/post/119956)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-07 16:39:29
+:alarm_clock: 更新时间: 2026-12-08 16:12:07
