@@ -35,16 +35,16 @@
     </summary>
 
 
+* [【2026-12-09】 大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法](https://sspai.com/post/120244)
+* [【2026-12-09】 当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事](https://sspai.com/post/120224)
+* [【2026-12-09】 城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋](https://sspai.com/post/120073)
+* [【2026-12-09】 派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等](https://sspai.com/post/120249)
 * [【2026-12-08】 社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票](https://sspai.com/post/120201)
 * [【2026-12-08】 我的 2026 年度好物](https://sspai.com/post/120162)
 * [【2026-12-08】 论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南](https://sspai.com/post/120065)
 * [【2026-12-08】 派早报：英国政府将于明年五月启动社交平台未成年人禁令等](https://sspai.com/post/120177)
 * [【2026-12-07】 派评 | 近期值得关注的 App](https://sspai.com/post/120157)
 * [【2026-12-07】 工作多年后，还有必要再读一个硕士吗？](https://sspai.com/post/120120)
-* [【2026-12-07】 LaunchOS：原生的启动台，给念旧的你](https://sspai.com/post/103701)
-* [【2026-12-06】 派早报：特斯拉 FSD 在中国落地](https://sspai.com/post/120108)
-* [【2026-12-06】 OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求](https://sspai.com/post/119330)
-* [【2026-12-05】 具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证](https://sspai.com/prime/story/inside-release-notes-261205)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-08 16:12:07
+:alarm_clock: 更新时间: 2026-12-09 18:40:59
