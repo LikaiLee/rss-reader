@@ -3,7 +3,7 @@
 ## 来源分类
 
 * [阮一峰的网络日志](#阮一峰的网络日志)
-* [少数派](#少数派) 【+4】
+* [少数派](#少数派) 【+3】
 * [V2EX](#V2EX) 【+50】
 * [知乎每日精选](#知乎每日精选)
 * [好工具周刊](#好工具周刊)
@@ -35,6 +35,9 @@
     </summary>
 
 
+* [【2026-12-10】 一日一技｜借 ESP8266 实现 NAS 远程开机](https://sspai.com/post/117393)
+* [【2026-12-10】 冬天也不用裹成球，这是你需要了解的冬季穿衣指南](https://sspai.com/post/93614)
+* [【2026-12-10】 派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等](https://sspai.com/post/120288)
 * [【2026-12-09】 大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法](https://sspai.com/post/120244)
 * [【2026-12-09】 当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事](https://sspai.com/post/120224)
 * [【2026-12-09】 城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋](https://sspai.com/post/120073)
@@ -42,9 +45,6 @@
 * [【2026-12-08】 社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票](https://sspai.com/post/120201)
 * [【2026-12-08】 我的 2026 年度好物](https://sspai.com/post/120162)
 * [【2026-12-08】 论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南](https://sspai.com/post/120065)
-* [【2026-12-08】 派早报：英国政府将于明年五月启动社交平台未成年人禁令等](https://sspai.com/post/120177)
-* [【2026-12-07】 派评 | 近期值得关注的 App](https://sspai.com/post/120157)
-* [【2026-12-07】 工作多年后，还有必要再读一个硕士吗？](https://sspai.com/post/120120)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-09 18:40:59
+:alarm_clock: 更新时间: 2026-12-10 20:33:34

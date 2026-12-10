@@ -1358,6 +1358,21 @@
         "url": "https://sspai.com/feed",
         "feeds": [
             {
+                "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+                "link": "https://sspai.com/post/117393",
+                "published": "2026-12-10"
+            },
+            {
+                "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+                "link": "https://sspai.com/post/93614",
+                "published": "2026-12-10"
+            },
+            {
+                "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+                "link": "https://sspai.com/post/120288",
+                "published": "2026-12-10"
+            },
+            {
                 "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
                 "link": "https://sspai.com/post/120244",
                 "published": "2026-12-09"
@@ -33608,7 +33623,7 @@
                 "published": "2021-10-20"
             }
         ],
-        "new_feeds": 4
+        "new_feeds": 3
     },
     {
         "id": 2,
