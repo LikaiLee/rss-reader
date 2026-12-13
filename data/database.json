@@ -1363,6 +1363,11 @@
         "url": "https://sspai.com/feed",
         "feeds": [
             {
+                "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+                "link": "https://sspai.com/post/118271",
+                "published": "2026-12-13"
+            },
+            {
                 "title": "如何看待可穿戴设备给出的健康建议？",
                 "link": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
                 "published": "2026-12-12"
@@ -33658,7 +33663,7 @@
                 "published": "2021-10-20"
             }
         ],
-        "new_feeds": 2
+        "new_feeds": 1
     },
     {
         "id": 2,

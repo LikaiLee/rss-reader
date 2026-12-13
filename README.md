@@ -3,7 +3,7 @@
 ## 来源分类
 
 * [阮一峰的网络日志](#阮一峰的网络日志)
-* [少数派](#少数派) 【+2】
+* [少数派](#少数派) 【+1】
 * [V2EX](#V2EX) 【+50】
 * [知乎每日精选](#知乎每日精选)
 * [好工具周刊](#好工具周刊)
@@ -35,6 +35,7 @@
     </summary>
 
 
+* [【2026-12-13】 我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告](https://sspai.com/post/118271)
 * [【2026-12-12】 如何看待可穿戴设备给出的健康建议？](https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices)
 * [【2026-12-12】 2026 全球主流 AI 大模型实测盘点](https://sspai.com/post/120297)
 * [【2026-12-11】 本周看什么 | 最近值得一看的 11 部作品](https://sspai.com/post/120420)
@@ -44,7 +45,6 @@
 * [【2026-12-10】 一日一技｜借 ESP8266 实现 NAS 远程开机](https://sspai.com/post/117393)
 * [【2026-12-10】 冬天也不用裹成球，这是你需要了解的冬季穿衣指南](https://sspai.com/post/93614)
 * [【2026-12-10】 派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等](https://sspai.com/post/120288)
-* [【2026-12-09】 大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法](https://sspai.com/post/120244)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-12 20:23:58
+:alarm_clock: 更新时间: 2026-12-13 19:42:30
