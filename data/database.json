@@ -1363,6 +1363,26 @@
         "url": "https://sspai.com/feed",
         "feeds": [
             {
+                "title": "派评 | 近期值得关注的 App",
+                "link": "https://sspai.com/post/120675",
+                "published": "2026-12-14"
+            },
+            {
+                "title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
+                "link": "https://sspai.com/post/120661",
+                "published": "2026-12-14"
+            },
+            {
+                "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+                "link": "https://sspai.com/post/120610",
+                "published": "2026-12-14"
+            },
+            {
+                "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
+                "link": "https://sspai.com/post/120643",
+                "published": "2026-12-13"
+            },
+            {
                 "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
                 "link": "https://sspai.com/post/118271",
                 "published": "2026-12-13"
@@ -33663,7 +33683,7 @@
                 "published": "2021-10-20"
             }
         ],
-        "new_feeds": 1
+        "new_feeds": 4
     },
     {
         "id": 2,

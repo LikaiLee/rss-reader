@@ -3,7 +3,7 @@
 ## 来源分类
 
 * [阮一峰的网络日志](#阮一峰的网络日志)
-* [少数派](#少数派) 【+1】
+* [少数派](#少数派) 【+4】
 * [V2EX](#V2EX) 【+50】
 * [知乎每日精选](#知乎每日精选)
 * [好工具周刊](#好工具周刊)
@@ -35,16 +35,16 @@
     </summary>
 
 
+* [【2026-12-14】 派评 | 近期值得关注的 App](https://sspai.com/post/120675)
+* [【2026-12-14】 从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验](https://sspai.com/post/120661)
+* [【2026-12-14】 不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感](https://sspai.com/post/120610)
+* [【2026-12-13】 派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班](https://sspai.com/post/120643)
 * [【2026-12-13】 我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告](https://sspai.com/post/118271)
 * [【2026-12-12】 如何看待可穿戴设备给出的健康建议？](https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices)
 * [【2026-12-12】 2026 全球主流 AI 大模型实测盘点](https://sspai.com/post/120297)
 * [【2026-12-11】 本周看什么 | 最近值得一看的 11 部作品](https://sspai.com/post/120420)
 * [【2026-12-11】 Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案](https://sspai.com/post/84834)
 * [【2026-12-11】 AI 时代，孩子还需要培养阅读能力吗？](https://sspai.com/post/118462)
-* [【2026-12-11】 派早报：小米推出多款新品等](https://sspai.com/post/120372)
-* [【2026-12-10】 一日一技｜借 ESP8266 实现 NAS 远程开机](https://sspai.com/post/117393)
-* [【2026-12-10】 冬天也不用裹成球，这是你需要了解的冬季穿衣指南](https://sspai.com/post/93614)
-* [【2026-12-10】 派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等](https://sspai.com/post/120288)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-13 19:42:30
+:alarm_clock: 更新时间: 2026-12-14 21:57:56
