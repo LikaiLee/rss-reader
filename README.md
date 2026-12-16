@@ -3,7 +3,7 @@
 ## 来源分类
 
 * [阮一峰的网络日志](#阮一峰的网络日志)
-* [少数派](#少数派) 【+4】
+* [少数派](#少数派) 【+5】
 * [V2EX](#V2EX) 【+50】
 * [知乎每日精选](#知乎每日精选)
 * [好工具周刊](#好工具周刊)
@@ -35,16 +35,16 @@
     </summary>
 
 
+* [【2026-12-15】 社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物](https://sspai.com/post/120727)
+* [【2026-12-15】 具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性](https://sspai.com/post/120587)
+* [【2026-12-15】 这个跨年夜，来贵阳和科技一起过节](https://sspai.com/post/120730)
+* [【2026-12-15】 国行 Apple 智能正式发布：这些功能已经准备好](https://sspai.com/post/118404)
+* [【2026-12-15】 派早报：vivo 发布 vivo S70 系列新机等](https://sspai.com/post/120722)
 * [【2026-12-14】 派评 | 近期值得关注的 App](https://sspai.com/post/120675)
 * [【2026-12-14】 从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验](https://sspai.com/post/120661)
 * [【2026-12-14】 不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感](https://sspai.com/post/120610)
 * [【2026-12-13】 派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班](https://sspai.com/post/120643)
 * [【2026-12-13】 我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告](https://sspai.com/post/118271)
-* [【2026-12-12】 如何看待可穿戴设备给出的健康建议？](https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices)
-* [【2026-12-12】 2026 全球主流 AI 大模型实测盘点](https://sspai.com/post/120297)
-* [【2026-12-11】 本周看什么 | 最近值得一看的 11 部作品](https://sspai.com/post/120420)
-* [【2026-12-11】 Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案](https://sspai.com/post/84834)
-* [【2026-12-11】 AI 时代，孩子还需要培养阅读能力吗？](https://sspai.com/post/118462)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-14 21:57:56
+:alarm_clock: 更新时间: 2026-12-16 00:54:57
