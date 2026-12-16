@@ -1363,6 +1363,26 @@
         "url": "https://sspai.com/feed",
         "feeds": [
             {
+                "title": "有关后量子加密，你值得了解的这些事",
+                "link": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
+                "published": "2026-12-16"
+            },
+            {
+                "title": "在寒冷的冬天，来一碗热乎乎的汤面吧",
+                "link": "https://sspai.com/post/94969",
+                "published": "2026-12-16"
+            },
+            {
+                "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+                "link": "https://sspai.com/post/118379",
+                "published": "2026-12-16"
+            },
+            {
+                "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
+                "link": "https://sspai.com/post/120800",
+                "published": "2026-12-16"
+            },
+            {
                 "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
                 "link": "https://sspai.com/post/120727",
                 "published": "2026-12-15"
@@ -33708,7 +33728,7 @@
                 "published": "2021-10-20"
             }
         ],
-        "new_feeds": 5
+        "new_feeds": 4
     },
     {
         "id": 2,
