@@ -1363,6 +1363,31 @@
         "url": "https://sspai.com/feed",
         "feeds": [
             {
+                "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
+                "link": "https://sspai.com/post/99910",
+                "published": "2026-12-17"
+            },
+            {
+                "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+                "link": "https://sspai.com/post/120090",
+                "published": "2026-12-17"
+            },
+            {
+                "title": "趁着年底，我们把几款复古周边做成了盲盒",
+                "link": "https://sspai.com/post/120850",
+                "published": "2026-12-17"
+            },
+            {
+                "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+                "link": "https://sspai.com/post/120537",
+                "published": "2026-12-17"
+            },
+            {
+                "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+                "link": "https://sspai.com/post/120876",
+                "published": "2026-12-17"
+            },
+            {
                 "title": "有关后量子加密，你值得了解的这些事",
                 "link": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
                 "published": "2026-12-16"
@@ -33728,7 +33753,7 @@
                 "published": "2021-10-20"
             }
         ],
-        "new_feeds": 4
+        "new_feeds": 5
     },
     {
         "id": 2,

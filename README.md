@@ -3,7 +3,7 @@
 ## 来源分类
 
 * [阮一峰的网络日志](#阮一峰的网络日志)
-* [少数派](#少数派) 【+4】
+* [少数派](#少数派) 【+5】
 * [V2EX](#V2EX) 【+50】
 * [知乎每日精选](#知乎每日精选)
 * [好工具周刊](#好工具周刊)
@@ -35,16 +35,16 @@
     </summary>
 
 
+* [【2026-12-17】 你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧](https://sspai.com/post/99910)
+* [【2026-12-17】 淘宝开店两年多，我开始用 AI 打理自己的生意](https://sspai.com/post/120090)
+* [【2026-12-17】 趁着年底，我们把几款复古周边做成了盲盒](https://sspai.com/post/120850)
+* [【2026-12-17】 日记 App 的文艺复兴：一本有触感、可以翻动的数字手账](https://sspai.com/post/120537)
+* [【2026-12-17】 派早报：Google 发布决策模型 Gemini Decision 2 等](https://sspai.com/post/120876)
 * [【2026-12-16】 有关后量子加密，你值得了解的这些事](https://sspai.com/prime/story/post-quantum-migration-under-the-hood)
 * [【2026-12-16】 在寒冷的冬天，来一碗热乎乎的汤面吧](https://sspai.com/post/94969)
 * [【2026-12-16】 用好 AI 的第一步：折腾提示词之前，先搞懂数据安全](https://sspai.com/post/118379)
 * [【2026-12-16】 派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等](https://sspai.com/post/120800)
 * [【2026-12-15】 社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物](https://sspai.com/post/120727)
-* [【2026-12-15】 具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性](https://sspai.com/post/120587)
-* [【2026-12-15】 这个跨年夜，来贵阳和科技一起过节](https://sspai.com/post/120730)
-* [【2026-12-15】 国行 Apple 智能正式发布：这些功能已经准备好](https://sspai.com/post/118404)
-* [【2026-12-15】 派早报：vivo 发布 vivo S70 系列新机等](https://sspai.com/post/120722)
-* [【2026-12-14】 派评 | 近期值得关注的 App](https://sspai.com/post/120675)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-16 15:47:32
+:alarm_clock: 更新时间: 2026-12-17 11:26:28
