@@ -2,7 +2,7 @@
 
 ## 来源分类
 
-* [阮一峰的网络日志](#阮一峰的网络日志)
+* [阮一峰的网络日志](#阮一峰的网络日志) 【+1】
 * [少数派](#少数派) 【+5】
 * [V2EX](#V2EX) 【+50】
 * [知乎每日精选](#知乎每日精选)
@@ -16,6 +16,7 @@
     </summary>
 
 
+* [【2026-12-18】 科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html)
 * [【2026-12-10】 科技爱好者周刊（第 423 期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html)
 * [【2026-12-04】 科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html)
 * [【2026-11-27】 科技爱好者周刊（第 421 期）：AI 的疯狂造富](http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html)
@@ -25,7 +26,6 @@
 * [【2026-10-30】 科技爱好者周刊（第 417 期）：不要让 AI 代表你](http://www.ruanyifeng.com/blog/2026/10/weekly-issue-417.html)
 * [【2026-10-23】 科技爱好者周刊（第 416 期）：编程已经面目全非](http://www.ruanyifeng.com/blog/2026/10/weekly-issue-416.html)
 * [【2026-10-16】 科技爱好者周刊（第 415 期）：3D 版《看不见的城市》](http://www.ruanyifeng.com/blog/2026/10/weekly-issue-415.html)
-* [【2026-10-08】 科技爱好者周刊（第 414 期）：Jev 决策模型有什么用](http://www.ruanyifeng.com/blog/2026/10/weekly-issue-414.html)
 * [:arrow_forward: 全部文章](data/阮一峰的网络日志.md)
 </details>
 
@@ -35,16 +35,16 @@
     </summary>
 
 
+* [【2026-12-18】 本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/120995)
+* [【2026-12-18】 具透 Plus：近期你可能感兴趣的小众硬件和外设](https://sspai.com/prime/story/inside-release-notes-261218)
+* [【2026-12-18】 受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey](https://sspai.com/post/119798)
+* [【2026-12-18】 11月音乐精选：听这6张专辑，开启新的缘分](https://sspai.com/post/120946)
+* [【2026-12-18】 派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等](https://sspai.com/post/120954)
 * [【2026-12-17】 你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧](https://sspai.com/post/99910)
 * [【2026-12-17】 淘宝开店两年多，我开始用 AI 打理自己的生意](https://sspai.com/post/120090)
 * [【2026-12-17】 趁着年底，我们把几款复古周边做成了盲盒](https://sspai.com/post/120850)
 * [【2026-12-17】 日记 App 的文艺复兴：一本有触感、可以翻动的数字手账](https://sspai.com/post/120537)
 * [【2026-12-17】 派早报：Google 发布决策模型 Gemini Decision 2 等](https://sspai.com/post/120876)
-* [【2026-12-16】 有关后量子加密，你值得了解的这些事](https://sspai.com/prime/story/post-quantum-migration-under-the-hood)
-* [【2026-12-16】 在寒冷的冬天，来一碗热乎乎的汤面吧](https://sspai.com/post/94969)
-* [【2026-12-16】 用好 AI 的第一步：折腾提示词之前，先搞懂数据安全](https://sspai.com/post/118379)
-* [【2026-12-16】 派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等](https://sspai.com/post/120800)
-* [【2026-12-15】 社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物](https://sspai.com/post/120727)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-17 11:26:28
+:alarm_clock: 更新时间: 2026-12-18 10:56:03

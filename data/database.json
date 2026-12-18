@@ -5,6 +5,11 @@
         "url": "http://www.ruanyifeng.com/blog/atom.xml",
         "feeds": [
             {
+                "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+                "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+                "published": "2026-12-18"
+            },
+            {
                 "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
                 "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
                 "published": "2026-12-10"
@@ -1355,13 +1360,38 @@
                 "published": "2021-10-08"
             }
         ],
-        "new_feeds": 0
+        "new_feeds": 1
     },
     {
         "id": 1,
         "title": "少数派",
         "url": "https://sspai.com/feed",
         "feeds": [
+            {
+                "title": "本周看什么 | 最近值得一看的 9 部作品",
+                "link": "https://sspai.com/post/120995",
+                "published": "2026-12-18"
+            },
+            {
+                "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+                "link": "https://sspai.com/prime/story/inside-release-notes-261218",
+                "published": "2026-12-18"
+            },
+            {
+                "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+                "link": "https://sspai.com/post/119798",
+                "published": "2026-12-18"
+            },
+            {
+                "title": "11月音乐精选：听这6张专辑，开启新的缘分",
+                "link": "https://sspai.com/post/120946",
+                "published": "2026-12-18"
+            },
+            {
+                "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+                "link": "https://sspai.com/post/120954",
+                "published": "2026-12-18"
+            },
             {
                 "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
                 "link": "https://sspai.com/post/99910",
