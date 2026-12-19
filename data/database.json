@@ -1360,13 +1360,23 @@
                 "published": "2021-10-08"
             }
         ],
-        "new_feeds": 1
+        "new_feeds": 0
     },
     {
         "id": 1,
         "title": "少数派",
         "url": "https://sspai.com/feed",
         "feeds": [
+            {
+                "title": "装了啥：少数派编辑部的年度应用",
+                "link": "https://sspai.com/prime/story/zhuanglesha-261219",
+                "published": "2026-12-19"
+            },
+            {
+                "title": "中国古代寺庙认神指南",
+                "link": "https://sspai.com/post/119975",
+                "published": "2026-12-19"
+            },
             {
                 "title": "本周看什么 | 最近值得一看的 9 部作品",
                 "link": "https://sspai.com/post/120995",
@@ -33783,7 +33793,7 @@
                 "published": "2021-10-20"
             }
         ],
-        "new_feeds": 5
+        "new_feeds": 2
     },
     {
         "id": 2,

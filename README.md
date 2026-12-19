@@ -2,8 +2,8 @@
 
 ## 来源分类
 
-* [阮一峰的网络日志](#阮一峰的网络日志) 【+1】
-* [少数派](#少数派) 【+5】
+* [阮一峰的网络日志](#阮一峰的网络日志)
+* [少数派](#少数派) 【+2】
 * [V2EX](#V2EX) 【+50】
 * [知乎每日精选](#知乎每日精选)
 * [好工具周刊](#好工具周刊)
@@ -35,6 +35,8 @@
     </summary>
 
 
+* [【2026-12-19】 装了啥：少数派编辑部的年度应用](https://sspai.com/prime/story/zhuanglesha-261219)
+* [【2026-12-19】 中国古代寺庙认神指南](https://sspai.com/post/119975)
 * [【2026-12-18】 本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/120995)
 * [【2026-12-18】 具透 Plus：近期你可能感兴趣的小众硬件和外设](https://sspai.com/prime/story/inside-release-notes-261218)
 * [【2026-12-18】 受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey](https://sspai.com/post/119798)
@@ -43,8 +45,6 @@
 * [【2026-12-17】 你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧](https://sspai.com/post/99910)
 * [【2026-12-17】 淘宝开店两年多，我开始用 AI 打理自己的生意](https://sspai.com/post/120090)
 * [【2026-12-17】 趁着年底，我们把几款复古周边做成了盲盒](https://sspai.com/post/120850)
-* [【2026-12-17】 日记 App 的文艺复兴：一本有触感、可以翻动的数字手账](https://sspai.com/post/120537)
-* [【2026-12-17】 派早报：Google 发布决策模型 Gemini Decision 2 等](https://sspai.com/post/120876)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-18 10:56:03
+:alarm_clock: 更新时间: 2026-12-19 10:27:28
