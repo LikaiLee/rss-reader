@@ -1368,6 +1368,11 @@
         "url": "https://sspai.com/feed",
         "feeds": [
             {
+                "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+                "link": "https://sspai.com/post/121048",
+                "published": "2026-12-19"
+            },
+            {
                 "title": "装了啥：少数派编辑部的年度应用",
                 "link": "https://sspai.com/prime/story/zhuanglesha-261219",
                 "published": "2026-12-19"
@@ -33793,7 +33798,7 @@
                 "published": "2021-10-20"
             }
         ],
-        "new_feeds": 2
+        "new_feeds": 1
     },
     {
         "id": 2,
