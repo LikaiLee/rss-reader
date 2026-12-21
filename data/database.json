@@ -1368,6 +1368,26 @@
         "url": "https://sspai.com/feed",
         "feeds": [
             {
+                "title": "派评 | 近期值得关注的 App",
+                "link": "https://sspai.com/post/121178",
+                "published": "2026-12-21"
+            },
+            {
+                "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+                "link": "https://sspai.com/post/120733",
+                "published": "2026-12-21"
+            },
+            {
+                "title": "一起盘算盘算，2026 到底哪家盘划算？",
+                "link": "https://sspai.com/post/121117",
+                "published": "2026-12-21"
+            },
+            {
+                "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+                "link": "https://sspai.com/post/121121",
+                "published": "2026-12-20"
+            },
+            {
                 "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
                 "link": "https://sspai.com/post/121048",
                 "published": "2026-12-19"
@@ -33798,7 +33818,7 @@
                 "published": "2021-10-20"
             }
         ],
-        "new_feeds": 1
+        "new_feeds": 4
     },
     {
         "id": 2,
