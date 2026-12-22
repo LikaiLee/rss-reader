@@ -35,16 +35,16 @@
     </summary>
 
 
+* [【2026-12-22】 社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据](https://sspai.com/post/121233)
+* [【2026-12-22】 App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔](https://sspai.com/post/120416)
+* [【2026-12-22】 回顾 2026 这一年，我的远程工作、开源与商业化](https://sspai.com/post/121051)
+* [【2026-12-22】 派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等](https://sspai.com/post/121210)
 * [【2026-12-21】 派评 | 近期值得关注的 App](https://sspai.com/post/121178)
 * [【2026-12-21】 尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家](https://sspai.com/post/120733)
 * [【2026-12-21】 一起盘算盘算，2026 到底哪家盘划算？](https://sspai.com/post/121117)
 * [【2026-12-20】 派早报：Anthropic 宣布扩大 Claude 安全限制](https://sspai.com/post/121121)
 * [【2026-12-19】 从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点](https://sspai.com/post/121048)
 * [【2026-12-19】 装了啥：少数派编辑部的年度应用](https://sspai.com/prime/story/zhuanglesha-261219)
-* [【2026-12-19】 中国古代寺庙认神指南](https://sspai.com/post/119975)
-* [【2026-12-18】 本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/120995)
-* [【2026-12-18】 具透 Plus：近期你可能感兴趣的小众硬件和外设](https://sspai.com/prime/story/inside-release-notes-261218)
-* [【2026-12-18】 受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey](https://sspai.com/post/119798)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-21 12:34:31
+:alarm_clock: 更新时间: 2026-12-22 12:25:20
