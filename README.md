@@ -35,16 +35,16 @@
     </summary>
 
 
+* [【2026-12-23】 从习惯养成的视角，重新设计 2027 年的「年度计划」](https://sspai.com/post/120381)
+* [【2026-12-23】 怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」](https://sspai.com/post/119597)
+* [【2026-12-23】 使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad](https://sspai.com/post/120623)
+* [【2026-12-23】 派早报：《塞尔达传说》真人电影预告公布等](https://sspai.com/post/121293)
 * [【2026-12-22】 社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据](https://sspai.com/post/121233)
 * [【2026-12-22】 App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔](https://sspai.com/post/120416)
 * [【2026-12-22】 回顾 2026 这一年，我的远程工作、开源与商业化](https://sspai.com/post/121051)
 * [【2026-12-22】 派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等](https://sspai.com/post/121210)
 * [【2026-12-21】 派评 | 近期值得关注的 App](https://sspai.com/post/121178)
 * [【2026-12-21】 尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家](https://sspai.com/post/120733)
-* [【2026-12-21】 一起盘算盘算，2026 到底哪家盘划算？](https://sspai.com/post/121117)
-* [【2026-12-20】 派早报：Anthropic 宣布扩大 Claude 安全限制](https://sspai.com/post/121121)
-* [【2026-12-19】 从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点](https://sspai.com/post/121048)
-* [【2026-12-19】 装了啥：少数派编辑部的年度应用](https://sspai.com/prime/story/zhuanglesha-261219)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-22 12:25:20
+:alarm_clock: 更新时间: 2026-12-23 11:59:02
