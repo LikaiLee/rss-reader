@@ -35,16 +35,16 @@
     </summary>
 
 
+* [【2026-12-24】 30 岁开始的养老计划，为了 80 岁还能独立拉屎](https://sspai.com/post/121231)
+* [【2026-12-24】 给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？](https://sspai.com/post/121329)
+* [【2026-12-24】 震惊瘫坐之余，我们如何思考 AI「神迹」](https://sspai.com/post/121024)
+* [【2026-12-24】 派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等](https://sspai.com/post/121384)
 * [【2026-12-23】 从习惯养成的视角，重新设计 2027 年的「年度计划」](https://sspai.com/post/120381)
 * [【2026-12-23】 怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」](https://sspai.com/post/119597)
 * [【2026-12-23】 使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad](https://sspai.com/post/120623)
 * [【2026-12-23】 派早报：《塞尔达传说》真人电影预告公布等](https://sspai.com/post/121293)
 * [【2026-12-22】 社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据](https://sspai.com/post/121233)
 * [【2026-12-22】 App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔](https://sspai.com/post/120416)
-* [【2026-12-22】 回顾 2026 这一年，我的远程工作、开源与商业化](https://sspai.com/post/121051)
-* [【2026-12-22】 派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等](https://sspai.com/post/121210)
-* [【2026-12-21】 派评 | 近期值得关注的 App](https://sspai.com/post/121178)
-* [【2026-12-21】 尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家](https://sspai.com/post/120733)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-23 11:59:02
+:alarm_clock: 更新时间: 2026-12-24 12:06:36
