@@ -5,6 +5,11 @@
         "url": "http://www.ruanyifeng.com/blog/atom.xml",
         "feeds": [
             {
+                "title": "科技爱好者周刊（第 425 期）：数学末日",
+                "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+                "published": "2026-12-25"
+            },
+            {
                 "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
                 "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
                 "published": "2026-12-18"
@@ -1360,13 +1365,33 @@
                 "published": "2021-10-08"
             }
         ],
-        "new_feeds": 0
+        "new_feeds": 1
     },
     {
         "id": 1,
         "title": "少数派",
         "url": "https://sspai.com/feed",
         "feeds": [
+            {
+                "title": "本周看什么 | 最近值得一看的 10 部作品",
+                "link": "https://sspai.com/post/121577",
+                "published": "2026-12-25"
+            },
+            {
+                "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+                "link": "https://sspai.com/post/121353",
+                "published": "2026-12-25"
+            },
+            {
+                "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+                "link": "https://sspai.com/post/119962",
+                "published": "2026-12-25"
+            },
+            {
+                "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+                "link": "https://sspai.com/post/121513",
+                "published": "2026-12-25"
+            },
             {
                 "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
                 "link": "https://sspai.com/post/121231",

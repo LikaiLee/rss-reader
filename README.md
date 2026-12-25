@@ -2,7 +2,7 @@
 
 ## 来源分类
 
-* [阮一峰的网络日志](#阮一峰的网络日志)
+* [阮一峰的网络日志](#阮一峰的网络日志) 【+1】
 * [少数派](#少数派) 【+4】
 * [V2EX](#V2EX) 【+50】
 * [知乎每日精选](#知乎每日精选)
@@ -16,6 +16,7 @@
     </summary>
 
 
+* [【2026-12-25】 科技爱好者周刊（第 425 期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html)
 * [【2026-12-18】 科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html)
 * [【2026-12-10】 科技爱好者周刊（第 423 期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html)
 * [【2026-12-04】 科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html)
@@ -25,7 +26,6 @@
 * [【2026-11-05】 科技爱好者周刊（第 418 期）：如果科技停止在21世纪初](http://www.ruanyifeng.com/blog/2026/11/weekly-issue-418.html)
 * [【2026-10-30】 科技爱好者周刊（第 417 期）：不要让 AI 代表你](http://www.ruanyifeng.com/blog/2026/10/weekly-issue-417.html)
 * [【2026-10-23】 科技爱好者周刊（第 416 期）：编程已经面目全非](http://www.ruanyifeng.com/blog/2026/10/weekly-issue-416.html)
-* [【2026-10-16】 科技爱好者周刊（第 415 期）：3D 版《看不见的城市》](http://www.ruanyifeng.com/blog/2026/10/weekly-issue-415.html)
 * [:arrow_forward: 全部文章](data/阮一峰的网络日志.md)
 </details>
 
@@ -35,16 +35,16 @@
     </summary>
 
 
+* [【2026-12-25】 本周看什么 | 最近值得一看的 10 部作品](https://sspai.com/post/121577)
+* [【2026-12-25】 城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353)
+* [【2026-12-25】 怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm](https://sspai.com/post/119962)
+* [【2026-12-25】 派早报：腾讯混元发布 Hy4.1 flash 模型等](https://sspai.com/post/121513)
 * [【2026-12-24】 30 岁开始的养老计划，为了 80 岁还能独立拉屎](https://sspai.com/post/121231)
 * [【2026-12-24】 给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？](https://sspai.com/post/121329)
 * [【2026-12-24】 震惊瘫坐之余，我们如何思考 AI「神迹」](https://sspai.com/post/121024)
 * [【2026-12-24】 派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等](https://sspai.com/post/121384)
 * [【2026-12-23】 从习惯养成的视角，重新设计 2027 年的「年度计划」](https://sspai.com/post/120381)
 * [【2026-12-23】 怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」](https://sspai.com/post/119597)
-* [【2026-12-23】 使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad](https://sspai.com/post/120623)
-* [【2026-12-23】 派早报：《塞尔达传说》真人电影预告公布等](https://sspai.com/post/121293)
-* [【2026-12-22】 社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据](https://sspai.com/post/121233)
-* [【2026-12-22】 App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔](https://sspai.com/post/120416)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-24 12:06:36
+:alarm_clock: 更新时间: 2026-12-25 11:55:47
