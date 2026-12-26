@@ -2,8 +2,8 @@
 
 ## 来源分类
 
-* [阮一峰的网络日志](#阮一峰的网络日志) 【+1】
-* [少数派](#少数派) 【+4】
+* [阮一峰的网络日志](#阮一峰的网络日志)
+* [少数派](#少数派) 【+1】
 * [V2EX](#V2EX) 【+50】
 * [知乎每日精选](#知乎每日精选)
 * [好工具周刊](#好工具周刊)
@@ -35,6 +35,7 @@
     </summary>
 
 
+* [【2026-12-26】 99 元，给新的一年留一点惊喜](https://sspai.com/post/121563)
 * [【2026-12-25】 本周看什么 | 最近值得一看的 10 部作品](https://sspai.com/post/121577)
 * [【2026-12-25】 城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353)
 * [【2026-12-25】 怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm](https://sspai.com/post/119962)
@@ -44,7 +45,6 @@
 * [【2026-12-24】 震惊瘫坐之余，我们如何思考 AI「神迹」](https://sspai.com/post/121024)
 * [【2026-12-24】 派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等](https://sspai.com/post/121384)
 * [【2026-12-23】 从习惯养成的视角，重新设计 2027 年的「年度计划」](https://sspai.com/post/120381)
-* [【2026-12-23】 怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」](https://sspai.com/post/119597)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-25 11:55:47
+:alarm_clock: 更新时间: 2026-12-26 11:25:55
