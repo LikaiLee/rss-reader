@@ -35,6 +35,7 @@
     </summary>
 
 
+* [【2026-12-27】 都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？](https://sspai.com/post/121442)
 * [【2026-12-26】 99 元，给新的一年留一点惊喜](https://sspai.com/post/121563)
 * [【2026-12-25】 本周看什么 | 最近值得一看的 10 部作品](https://sspai.com/post/121577)
 * [【2026-12-25】 城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353)
@@ -44,7 +45,6 @@
 * [【2026-12-24】 给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？](https://sspai.com/post/121329)
 * [【2026-12-24】 震惊瘫坐之余，我们如何思考 AI「神迹」](https://sspai.com/post/121024)
 * [【2026-12-24】 派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等](https://sspai.com/post/121384)
-* [【2026-12-23】 从习惯养成的视角，重新设计 2027 年的「年度计划」](https://sspai.com/post/120381)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-26 11:25:55
+:alarm_clock: 更新时间: 2026-12-27 11:35:28
