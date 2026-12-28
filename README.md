@@ -3,7 +3,7 @@
 ## 来源分类
 
 * [阮一峰的网络日志](#阮一峰的网络日志)
-* [少数派](#少数派) 【+1】
+* [少数派](#少数派) 【+4】
 * [V2EX](#V2EX) 【+50】
 * [知乎每日精选](#知乎每日精选)
 * [好工具周刊](#好工具周刊)
@@ -35,16 +35,16 @@
     </summary>
 
 
+* [【2026-12-28】 派评 | 近期值得关注的 App](https://sspai.com/post/121804)
+* [【2026-12-28】 教育的新目标，绝不是换套题来做](https://sspai.com/post/121710)
+* [【2026-12-28】 一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势](https://sspai.com/post/121230)
+* [【2026-12-27】 派早报：国补带动销售超 2.4 万亿，将优化实施机制](https://sspai.com/post/121734)
 * [【2026-12-27】 都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？](https://sspai.com/post/121442)
 * [【2026-12-26】 99 元，给新的一年留一点惊喜](https://sspai.com/post/121563)
 * [【2026-12-25】 本周看什么 | 最近值得一看的 10 部作品](https://sspai.com/post/121577)
 * [【2026-12-25】 城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353)
 * [【2026-12-25】 怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm](https://sspai.com/post/119962)
 * [【2026-12-25】 派早报：腾讯混元发布 Hy4.1 flash 模型等](https://sspai.com/post/121513)
-* [【2026-12-24】 30 岁开始的养老计划，为了 80 岁还能独立拉屎](https://sspai.com/post/121231)
-* [【2026-12-24】 给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？](https://sspai.com/post/121329)
-* [【2026-12-24】 震惊瘫坐之余，我们如何思考 AI「神迹」](https://sspai.com/post/121024)
-* [【2026-12-24】 派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等](https://sspai.com/post/121384)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-27 11:35:28
+:alarm_clock: 更新时间: 2026-12-28 13:54:42

@@ -1373,6 +1373,26 @@
         "url": "https://sspai.com/feed",
         "feeds": [
             {
+                "title": "派评 | 近期值得关注的 App",
+                "link": "https://sspai.com/post/121804",
+                "published": "2026-12-28"
+            },
+            {
+                "title": "教育的新目标，绝不是换套题来做",
+                "link": "https://sspai.com/post/121710",
+                "published": "2026-12-28"
+            },
+            {
+                "title": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
+                "link": "https://sspai.com/post/121230",
+                "published": "2026-12-28"
+            },
+            {
+                "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+                "link": "https://sspai.com/post/121734",
+                "published": "2026-12-27"
+            },
+            {
                 "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
                 "link": "https://sspai.com/post/121442",
                 "published": "2026-12-27"
@@ -33913,7 +33933,7 @@
                 "published": "2021-10-20"
             }
         ],
-        "new_feeds": 1
+        "new_feeds": 4
     },
     {
         "id": 2,
