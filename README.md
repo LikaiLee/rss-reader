@@ -35,16 +35,16 @@
     </summary>
 
 
+* [【2026-12-29】 社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单](https://sspai.com/post/121846)
+* [【2026-12-29】 对话 INFTYLAB：一个「设计师团队」的产品哲学](https://sspai.com/post/121807)
+* [【2026-12-29】 App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你](https://sspai.com/post/120982)
+* [【2026-12-29】 派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等](https://sspai.com/post/121835)
 * [【2026-12-28】 派评 | 近期值得关注的 App](https://sspai.com/post/121804)
 * [【2026-12-28】 教育的新目标，绝不是换套题来做](https://sspai.com/post/121710)
 * [【2026-12-28】 一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势](https://sspai.com/post/121230)
 * [【2026-12-27】 派早报：国补带动销售超 2.4 万亿，将优化实施机制](https://sspai.com/post/121734)
 * [【2026-12-27】 都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？](https://sspai.com/post/121442)
 * [【2026-12-26】 99 元，给新的一年留一点惊喜](https://sspai.com/post/121563)
-* [【2026-12-25】 本周看什么 | 最近值得一看的 10 部作品](https://sspai.com/post/121577)
-* [【2026-12-25】 城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353)
-* [【2026-12-25】 怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm](https://sspai.com/post/119962)
-* [【2026-12-25】 派早报：腾讯混元发布 Hy4.1 flash 模型等](https://sspai.com/post/121513)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2026-12-28 13:54:42
+:alarm_clock: 更新时间: 2026-12-29 13:17:48
