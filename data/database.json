@@ -1373,6 +1373,31 @@
         "url": "https://sspai.com/feed",
         "feeds": [
             {
+                "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+                "link": "https://sspai.com/post/121517",
+                "published": "2026-12-30"
+            },
+            {
+                "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
+                "link": "https://sspai.com/post/121770",
+                "published": "2026-12-30"
+            },
+            {
+                "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
+                "link": "https://sspai.com/post/121876",
+                "published": "2026-12-30"
+            },
+            {
+                "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+                "link": "https://sspai.com/post/121562",
+                "published": "2026-12-30"
+            },
+            {
+                "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+                "link": "https://sspai.com/post/121914",
+                "published": "2026-12-29"
+            },
+            {
                 "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
                 "link": "https://sspai.com/post/121846",
                 "published": "2026-12-29"
@@ -33953,7 +33978,7 @@
                 "published": "2021-10-20"
             }
         ],
-        "new_feeds": 4
+        "new_feeds": 5
     },
     {
         "id": 2,
