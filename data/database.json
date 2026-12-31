@@ -1373,6 +1373,26 @@
         "url": "https://sspai.com/feed",
         "feeds": [
             {
+                "title": "新玩意 258｜少数派的编辑们最近买了啥？",
+                "link": "https://sspai.com/post/122084",
+                "published": "2026-12-31"
+            },
+            {
+                "title": "告别 2026，用这些数据回顾这一年",
+                "link": "https://sspai.com/post/121840",
+                "published": "2026-12-31"
+            },
+            {
+                "title": "城市漫游指南：在神户、在山与海之间散步",
+                "link": "https://sspai.com/post/121822",
+                "published": "2026-12-31"
+            },
+            {
+                "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+                "link": "https://sspai.com/post/121983",
+                "published": "2026-12-31"
+            },
+            {
                 "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
                 "link": "https://sspai.com/post/121517",
                 "published": "2026-12-30"
@@ -33978,7 +33998,7 @@
                 "published": "2021-10-20"
             }
         ],
-        "new_feeds": 5
+        "new_feeds": 4
     },
     {
         "id": 2,
