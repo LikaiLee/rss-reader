@@ -1373,6 +1373,11 @@
         "url": "https://sspai.com/feed",
         "feeds": [
             {
+                "title": "本周看什么 | 最近值得一看的 9 部作品",
+                "link": "https://sspai.com/post/122079",
+                "published": "2027-01-01"
+            },
+            {
                 "title": "新玩意 258｜少数派的编辑们最近买了啥？",
                 "link": "https://sspai.com/post/122084",
                 "published": "2026-12-31"
@@ -33998,7 +34003,7 @@
                 "published": "2021-10-20"
             }
         ],
-        "new_feeds": 4
+        "new_feeds": 1
     },
     {
         "id": 2,
