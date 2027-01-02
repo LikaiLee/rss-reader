@@ -35,6 +35,7 @@
     </summary>
 
 
+* [【2027-01-02】 App+1 | 光韵：让 Mac 的多屏亮度更好调节](https://sspai.com/post/121503)
 * [【2027-01-01】 本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/122079)
 * [【2026-12-31】 新玩意 258｜少数派的编辑们最近买了啥？](https://sspai.com/post/122084)
 * [【2026-12-31】 告别 2026，用这些数据回顾这一年](https://sspai.com/post/121840)
@@ -44,7 +45,6 @@
 * [【2026-12-30】 看什么·特别篇 | 为你的 2026 年度最佳颁个奖](https://sspai.com/post/121770)
 * [【2026-12-30】 《明日公园·少数派播客》特辑已经上线，欢迎订阅](https://sspai.com/post/121876)
 * [【2026-12-30】 App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标](https://sspai.com/post/121562)
-* [【2026-12-29】 派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等](https://sspai.com/post/121914)
 * [:arrow_forward: 全部文章](data/少数派.md)
 </details>
 
@@ -111,4 +111,4 @@
 ![build](https://github.com/LikaiLee/rss-reader/workflows/rss%20reader/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/likailee/rss-reader)
 ![pv](https://pageview.vercel.app/?github_user=likailee) <br>
-:alarm_clock: 更新时间: 2027-01-01 13:24:05
+:alarm_clock: 更新时间: 2027-01-02 11:57:08
